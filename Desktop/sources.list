@@ -1,0 +1,7 @@
+#deb cdrom:[Kali GNU/Linux 2025.2rc1 _Kali-last-snapshot_ - Official amd64 BD Binary-1 with firmware 20250529-18:19]/ kali-rolling contrib main non-free non-free-firmware
+
+# This system was installed using small removable media
+# (e.g. netinst, live or single CD). The matching "deb cdrom"
+# entries were disabled at the end of the installation process.
+# For information about how to configure apt package sources,
+# see the sources.list(5) manual.

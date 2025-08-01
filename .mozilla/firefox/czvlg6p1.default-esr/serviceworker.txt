@@ -1,0 +1,13 @@
+9
+
+https://web.telegram.org/k/
+https://web.telegram.org/k/sw-DpW9SdWp.js
+true
+{c6b457d0-6f93-4e68-ae86-11ac4cde070f}
+0
+1754045932885785
+1754045933005821
+1754045931767017
+0
+true
+#

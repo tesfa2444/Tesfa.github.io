@@ -1,0 +1,24 @@
+[CLIENT] 0x4600045
+  [CLIENT_ID] 23e8dc498-d2f6-4803-a6c5-f03e9ea1ffe4
+  [CLIENT_LEADER] 0x4600001
+  [WINDOW_ROLE] browser
+  [RES_NAME] Navigator
+  [RES_CLASS] firefox-esr
+  [WM_NAME] እድህ አለ - Google Docs — Mozilla Firefox
+  [WM_COMMAND] (1) "firefox-esr"
+  [GEOMETRY] (-24,13,1328,989)
+  [GEOMETRY-MAXIMIZED] (-24,13,1328,989)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x10000
+[CLIENT] 0x4c00007
+  [CLIENT_ID] 241d69657-1cdc-4536-a60a-b11a9475071c
+  [CLIENT_LEADER] 0x4c00009
+  [RES_NAME] qterminal
+  [RES_CLASS] qterminal
+  [WM_NAME] kali@kali: ~
+  [GEOMETRY] (90,66,1736,820)
+  [GEOMETRY-MAXIMIZED] (90,66,1736,820)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x10080

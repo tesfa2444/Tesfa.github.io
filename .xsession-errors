@@ -1,0 +1,1391 @@
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting XAUTHORITY=/home/kali/.Xauthority
+/etc/X11/Xsession.d/30x11-common_xresources: line 16: has_option: command not found
+/etc/X11/Xsession.d/50x11-common_determine-startup: line 10: has_option: command not found
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+/etc/X11/Xsession.d/75dbus_dbus-launch: line 9: has_option: command not found
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+/etc/X11/Xsession.d/90x11-common_ssh-agent: line 9: has_option: command not found
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+dbus-update-activation-environment: setting POWERSHELL_UPDATECHECK=Off
+dbus-update-activation-environment: setting LANGUAGE=en_US:en
+dbus-update-activation-environment: setting POWERSHELL_TELEMETRY_OPTOUT=1
+dbus-update-activation-environment: setting DOTNET_CLI_TELEMETRY_OPTOUT=1
+dbus-update-activation-environment: setting NMAP_PRIVILEGED=
+dbus-update-activation-environment: setting DESKTOP_SESSION=lightdm-xsession
+dbus-update-activation-environment: setting PWD=/home/kali
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=lightdm-xsession
+dbus-update-activation-environment: setting LOGNAME=kali
+dbus-update-activation-environment: setting QT_QPA_PLATFORMTHEME=qt5ct
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting XAUTHORITY=/home/kali/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/kali
+dbus-update-activation-environment: setting COMMAND_NOT_FOUND_INSTALL_PROMPT=1
+dbus-update-activation-environment: setting HOME=/home/kali
+dbus-update-activation-environment: setting LANG=en_US.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting USER=kali
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting SHLVL=0
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting QT_AUTO_SCREEN_SCALE_FACTOR=0
+dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/xfce4:/usr/local/share/:/usr/share/
+dbus-update-activation-environment: setting PATH=/home/kali/.local/bin:/usr/local/sbin:/usr/sbin:/sbin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/home/kali/.dotnet/tools
+dbus-update-activation-environment: setting GDMSESSION=lightdm-xsession
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+** Message: 00:40:59.165: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+** Message: 00:40:59.165: Failed to get _NET_WORKAREA; using full screen dimensions
+** Message: 00:40:59.165: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 00:40:59.165: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+gpg-agent: a gpg-agent is already running - not starting a new one
+** Message: 00:41:01.467: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+** Message: 00:41:02.052: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+
+(xfwm4:1199): xfwm4-WARNING **: 00:41:02.357: Unsupported GL renderer (llvmpipe (LLVM 19.1.7, 256 bits)).
+/usr/bin/pkcs11-register: option '--skip-chrome' doesn't allow an argument
+
+(polkit-mate-authentication-agent-1:1372): GLib-CRITICAL **: 00:41:12.636: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:1372): polkit-mate-1-WARNING **: 00:41:12.690: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+blueman-applet 00.41.20 WARNING  PluginManager:153 __load_plugin: Not loading PPPSupport because its conflict has higher priority
+blueman-applet 00.41.20 WARNING  PluginManager:153 __load_plugin: Not loading DhcpClient because its conflict has higher priority
+blueman-applet 00.41.21 WARNING  DiscvManager:122 update_menuitems: warning: Adapter is None
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::SystemPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::ToolButtonPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::ButtonPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::CheckBoxPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::RadioButtonPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::HeaderPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::ItemViewPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::MessageBoxLabelPelette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::TabBarPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::LabelPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::GroupBoxPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::MenuPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::MenuBarPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::TextEditPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::TextEditPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::TextLineEditPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::ToolTipPalette
+virtual QVariant Qt6CTPlatformTheme::themeHint(QPlatformTheme::ThemeHint) const
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::SystemPalette
+virtual QVariant Qt6CTPlatformTheme::themeHint(QPlatformTheme::ThemeHint) const
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::SystemPalette
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::SystemPalette
+virtual const QPalette* Qt6CTPlatformTheme::palette(QPlatformTheme::Palette) const QPlatformTheme::ToolTipPalette
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+[Parent 2249, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:2249): CRITICAL **: 00:43:08.825: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 2249, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:2249): CRITICAL **: 00:43:08.857: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483687"
+qt.accessibility.atspi: Accessible invalid: QAccessibleInterface(0x55ff01d25370 invalid) "/org/a11y/atspi/accessible/2147483689"
+
+(orca:1358): dbind-WARNING **: 00:52:58.969: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.969: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:58.970: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.118: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.121: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.122: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.122: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.929: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:52:59.929: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 00:57:40.465: Got no valid source accessible for signal StateChanged from interface Object
+
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+[Parent 19448, Main Thread] WARNING: impl_GetURI: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:16:39.686: impl_GetURI: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:16:39.763: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:16:39.787: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_GetURI: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:16:39.867: impl_GetURI: assertion 'ATK_IS_HYPERLINK (link)' failed
+
+(orca:1358): dbind-WARNING **: 01:17:30.733: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.828: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.828: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.828: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.857: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.857: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:30.952: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.082: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.082: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.082: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.082: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.082: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.230: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.231: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.231: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.231: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.331: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.331: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.331: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:31.331: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:33.073: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:17:33.074: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:18:50.642: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.013: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.017: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.019: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.027: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.028: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.044: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.047: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.050: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.050: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.060: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.062: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.067: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.068: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.080: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.081: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.096: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.096: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.102: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.104: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.108: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.110: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.145: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.147: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.149: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.151: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.159: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.159: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.178: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.179: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.182: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.185: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.189: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.189: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.211: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.211: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.217: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.218: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.222: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.222: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.228: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.229: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.244: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.248: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.258: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.259: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.268: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.269: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.279: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.280: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.290: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.290: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.299: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.300: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.328: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.330: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.339: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.339: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.490: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.491: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.815: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:24:44.815: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 01:27:57.908: Got no valid source accessible for signal StateChanged from interface Object
+
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:33:58.631: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:33:58.632: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:34:42.173: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 01:34:42.174: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:35:41.554: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:35:56.818: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:02.327: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:10.922: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:21.982: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:32.851: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:34.386: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:55.112: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:36:58.342: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:37:01.721: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:37:04.405: g_value_type_compatible: assertion 'src_type' failed
+[Parent 19448, Main Thread] WARNING: g_value_type_compatible: assertion 'src_type' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+(firefox-esr:19448): GLib-GObject-CRITICAL **: 01:37:05.639: g_value_type_compatible: assertion 'src_type' failed
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+qt.accessibility.atspi: Subscription string not handled: "Window:Destroy:"
+
+(orca:1358): dbind-WARNING **: 02:02:35.537: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.542: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.543: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.553: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.554: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.561: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.562: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.570: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.572: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.587: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.588: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.591: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.592: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.603: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.603: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.623: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.624: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.642: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.644: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.647: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.654: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.661: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.667: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.672: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.678: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.685: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.685: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.693: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.693: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.704: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.706: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.711: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:35.712: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:36.321: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:02:36.321: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:03:26.582: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.658: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.663: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.664: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.688: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.689: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.694: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.694: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.713: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.715: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.726: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.727: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.747: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.756: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.765: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.766: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.772: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.773: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.794: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.795: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.823: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.825: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.843: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.845: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.873: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.876: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.883: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.885: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.893: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.898: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.908: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.910: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.914: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.915: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.940: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.940: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.944: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.945: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.964: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.972: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.980: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:05.982: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.015: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.015: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.064: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.065: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.075: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.077: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.096: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.096: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.125: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.126: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.129: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.131: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.139: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.139: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.164: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.166: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.174: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.174: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.191: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.194: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.214: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.222: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.244: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.246: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.396: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:06.398: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:07.131: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:08:07.132: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:09:15.175: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.252: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.256: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.257: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.265: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.266: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.284: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.284: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.295: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.299: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.302: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.303: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.324: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.325: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.343: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.349: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.358: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.367: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.372: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.374: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.378: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.378: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.387: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.387: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.398: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.398: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.447: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.448: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.498: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.500: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.518: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.519: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.532: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.533: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.538: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.538: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.575: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.577: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.587: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.588: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.648: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.651: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.657: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.658: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.667: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.668: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.681: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.682: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.687: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.688: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.698: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.700: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.715: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.715: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.719: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.722: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.728: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.730: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.748: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.749: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.780: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.782: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.827: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.833: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.865: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:48.866: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:49.264: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:11:49.395: Got no valid source accessible for signal StateChanged from interface Object
+
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.223: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.224: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.225: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.226: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:14:48.226: Got no valid source accessible for signal StateChanged from interface Object
+
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+qt.accessibility.atspi: Could not find accessible on path: "/org/a11y/atspi/accessible/2147483709"
+
+(orca:1358): dbind-WARNING **: 02:16:03.824: Got no valid source accessible for signal StateChanged from interface Object
+
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.056: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.061: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.067: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.068: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.081: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.087: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.100: impl_get_StartIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+[Parent 19448, Main Thread] WARNING: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:187
+
+** (firefox-esr:19448): CRITICAL **: 02:22:43.101: impl_get_EndIndex: assertion 'ATK_IS_HYPERLINK (link)' failed
+
+(orca:1358): dbind-WARNING **: 02:23:18.373: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.374: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.374: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.375: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.376: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.376: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.388: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.388: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.392: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.394: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.401: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.402: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.412: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.420: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.424: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.429: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.441: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.444: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.455: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.457: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.461: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.464: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.505: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.506: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.603: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:18.604: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:19.222: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:23:19.222: Got no valid source accessible for signal StateChanged from interface Object
+
+
+(orca:1358): dbind-WARNING **: 02:26:59.732: Got no valid source accessible for signal StateChanged from interface Object
+
